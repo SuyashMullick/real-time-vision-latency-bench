@@ -1,0 +1,11 @@
+build/
+build_gpu/
+data/uav0000297_00000_v/
+results/raw/commands_*.csv
+models/*.onnx
+models/*.xml
+models/*.bin
+models/*.pt
+models/*.weights
+.DS_Store
+*.swp
