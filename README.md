@@ -5,7 +5,9 @@
 
 A high-performance C++20 perception pipeline designed for high-fidelity "glass-to-command" latency benchmarking. This project implements a deterministic vision loop optimized for real-time UAV tracking and drone-based multi-object tracking (MOT).
 
-![Annotated UAV Tracking](annotated_uav_gpu_eval.mp4)
+<div align="center">
+  <video src="annotated_uav_gpu_eval.mp4" width="100%" controls></video>
+</div>
 
 ---
 
